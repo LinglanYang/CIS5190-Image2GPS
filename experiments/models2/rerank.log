@@ -1,0 +1,9 @@
+baseline clean/shift: k3,t0.05 16.01/16.60 k5,t0.05 15.93/16.73 k5,t0.1 16.18/17.19
+crop-TTA avg: k3,t0.05 16.03/16.75 k5,t0.05 16.09/16.65 k5,t0.1 16.17/16.97
+flip-TTA avg: k3,t0.05 16.17/16.83 k5,t0.05 16.32/16.91 k5,t0.1 16.46/17.21
+rerank layer8 mutual-NN: clean 15.88 shifted 16.70 (lam 0.25, k 3, t 0.1)
+rerank layer8 mutual-NN near: clean 16.03 shifted 16.82 (lam 0.25, k 3, t 0.1)
+rerank layer8 soft-aligned: clean 15.95 shifted 16.72 (lam 0.25, k 3, t 0.1)
+rerank layer12 mutual-NN: clean 15.87 shifted 16.41 (lam 0.25, k 3, t 0.1)
+rerank layer12 mutual-NN near: clean 15.95 shifted 16.57 (lam 0.25, k 3, t 0.1)
+rerank layer12 soft-aligned: clean 15.98 shifted 16.64 (lam 0.25, k 3, t 0.1)

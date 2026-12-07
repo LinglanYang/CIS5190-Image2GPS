@@ -1,0 +1,98 @@
+[exp4 cell classification] fold 0: 42.30 m  (142s)
+[exp4 cell classification] fold 1: 47.86 m  (277s)
+[exp4 cell classification] fold 2: 31.11 m  (413s)
+[exp4 cell classification] fold 3: 35.09 m  (548s)
+[exp4 cell classification] fold 4: 42.56 m  (705s)
+[exp4 cell classification] 5-fold mean 39.78 ± 5.94 m, median 26.22 m
+[exp5 fine-tuned kNN] fold 0: 36.24 m  (1s)
+[exp5 fine-tuned kNN] fold 1: 47.73 m  (1s)
+[exp5 fine-tuned kNN] fold 2: 24.50 m  (1s)
+[exp5 fine-tuned kNN] fold 3: 27.95 m  (1s)
+[exp5 fine-tuned kNN] fold 4: 39.61 m  (1s)
+[exp5 fine-tuned kNN] 5-fold mean 35.21 ± 8.30 m, median 19.06 m
+[exp6 pretrained plain k5] fold 0: 54.76 m  (1s)
+[exp6 pretrained plain k5] fold 1: 61.64 m  (2s)
+[exp6 pretrained plain k5] fold 2: 46.52 m  (2s)
+[exp6 pretrained plain k5] fold 3: 55.29 m  (2s)
+[exp6 pretrained plain k5] fold 4: 52.84 m  (3s)
+[exp6 pretrained plain k5] 5-fold mean 54.21 ± 4.85 m, median 34.54 m
+[exp6 pretrained qe m3 k5] fold 0: 58.60 m  (0s)
+[exp6 pretrained qe m3 k5] fold 1: 67.07 m  (0s)
+[exp6 pretrained qe m3 k5] fold 2: 46.39 m  (0s)
+[exp6 pretrained qe m3 k5] fold 3: 56.64 m  (0s)
+[exp6 pretrained qe m3 k5] fold 4: 58.36 m  (0s)
+[exp6 pretrained qe m3 k5] 5-fold mean 57.41 ± 6.60 m, median 27.95 m
+[exp6 pretrained geo r20 k10] fold 0: 62.97 m  (0s)
+[exp6 pretrained geo r20 k10] fold 1: 67.26 m  (0s)
+[exp6 pretrained geo r20 k10] fold 2: 44.66 m  (1s)
+[exp6 pretrained geo r20 k10] fold 3: 56.25 m  (1s)
+[exp6 pretrained geo r20 k10] fold 4: 60.64 m  (1s)
+[exp6 pretrained geo r20 k10] 5-fold mean 58.35 ± 7.72 m, median 25.48 m
+[exp6 pretrained geo r30 k10] fold 0: 61.70 m  (0s)
+[exp6 pretrained geo r30 k10] fold 1: 68.92 m  (0s)
+[exp6 pretrained geo r30 k10] fold 2: 44.88 m  (0s)
+[exp6 pretrained geo r30 k10] fold 3: 57.69 m  (0s)
+[exp6 pretrained geo r30 k10] fold 4: 58.68 m  (1s)
+[exp6 pretrained geo r30 k10] 5-fold mean 58.37 ± 7.81 m, median 24.97 m
+[exp6 pretrained geo r30 k20] fold 0: 60.87 m  (0s)
+[exp6 pretrained geo r30 k20] fold 1: 69.08 m  (0s)
+[exp6 pretrained geo r30 k20] fold 2: 45.24 m  (0s)
+[exp6 pretrained geo r30 k20] fold 3: 56.48 m  (1s)
+[exp6 pretrained geo r30 k20] fold 4: 58.82 m  (1s)
+[exp6 pretrained geo r30 k20] 5-fold mean 58.10 ± 7.70 m, median 24.92 m
+[exp6 pretrained qe m3 + geo r30 k10] fold 0: 61.54 m  (0s)
+[exp6 pretrained qe m3 + geo r30 k10] fold 1: 70.23 m  (0s)
+[exp6 pretrained qe m3 + geo r30 k10] fold 2: 45.52 m  (0s)
+[exp6 pretrained qe m3 + geo r30 k10] fold 3: 56.82 m  (1s)
+[exp6 pretrained qe m3 + geo r30 k10] fold 4: 61.65 m  (1s)
+[exp6 pretrained qe m3 + geo r30 k10] 5-fold mean 59.15 ± 8.07 m, median 25.55 m
+[exp6 finetuned plain k5] fold 0: 36.24 m  (0s)
+[exp6 finetuned plain k5] fold 1: 47.73 m  (0s)
+[exp6 finetuned plain k5] fold 2: 24.50 m  (0s)
+[exp6 finetuned plain k5] fold 3: 27.95 m  (0s)
+[exp6 finetuned plain k5] fold 4: 39.61 m  (1s)
+[exp6 finetuned plain k5] 5-fold mean 35.21 ± 8.30 m, median 19.06 m
+[exp6 finetuned qe m3 k5] fold 0: 38.83 m  (0s)
+[exp6 finetuned qe m3 k5] fold 1: 50.54 m  (0s)
+[exp6 finetuned qe m3 k5] fold 2: 26.61 m  (0s)
+[exp6 finetuned qe m3 k5] fold 3: 28.06 m  (1s)
+[exp6 finetuned qe m3 k5] fold 4: 40.70 m  (1s)
+[exp6 finetuned qe m3 k5] 5-fold mean 36.95 ± 8.81 m, median 19.07 m
+[exp6 finetuned geo r20 k10] fold 0: 38.21 m  (0s)
+[exp6 finetuned geo r20 k10] fold 1: 50.00 m  (0s)
+[exp6 finetuned geo r20 k10] fold 2: 26.28 m  (1s)
+[exp6 finetuned geo r20 k10] fold 3: 28.55 m  (1s)
+[exp6 finetuned geo r20 k10] fold 4: 40.79 m  (1s)
+[exp6 finetuned geo r20 k10] 5-fold mean 36.77 ± 8.62 m, median 18.58 m
+[exp6 finetuned geo r30 k10] fold 0: 37.23 m  (0s)
+[exp6 finetuned geo r30 k10] fold 1: 49.90 m  (0s)
+[exp6 finetuned geo r30 k10] fold 2: 25.98 m  (1s)
+[exp6 finetuned geo r30 k10] fold 3: 28.45 m  (1s)
+[exp6 finetuned geo r30 k10] fold 4: 41.01 m  (1s)
+[exp6 finetuned geo r30 k10] 5-fold mean 36.52 ± 8.67 m, median 18.41 m
+[exp6 finetuned geo r30 k20] fold 0: 37.14 m  (0s)
+[exp6 finetuned geo r30 k20] fold 1: 49.34 m  (0s)
+[exp6 finetuned geo r30 k20] fold 2: 25.83 m  (1s)
+[exp6 finetuned geo r30 k20] fold 3: 28.32 m  (1s)
+[exp6 finetuned geo r30 k20] fold 4: 41.36 m  (1s)
+[exp6 finetuned geo r30 k20] 5-fold mean 36.40 ± 8.60 m, median 18.33 m
+[exp6 finetuned qe m3 + geo r30 k10] fold 0: 39.37 m  (0s)
+[exp6 finetuned qe m3 + geo r30 k10] fold 1: 50.93 m  (0s)
+[exp6 finetuned qe m3 + geo r30 k10] fold 2: 26.73 m  (0s)
+[exp6 finetuned qe m3 + geo r30 k10] fold 3: 27.71 m  (1s)
+[exp6 finetuned qe m3 + geo r30 k10] fold 4: 40.99 m  (1s)
+[exp6 finetuned qe m3 + geo r30 k10] 5-fold mean 37.15 ± 9.03 m, median 18.85 m
+
+exp6 summary:
+   35.21 ±  8.30 m  finetuned  plain k5
+   36.40 ±  8.60 m  finetuned  geo r30 k20
+   36.52 ±  8.67 m  finetuned  geo r30 k10
+   36.77 ±  8.62 m  finetuned  geo r20 k10
+   36.95 ±  8.81 m  finetuned  qe m3 k5
+   37.15 ±  9.03 m  finetuned  qe m3 + geo r30 k10
+   54.21 ±  4.85 m  pretrained plain k5
+   57.41 ±  6.60 m  pretrained qe m3 k5
+   58.10 ±  7.70 m  pretrained geo r30 k20
+   58.35 ±  7.72 m  pretrained geo r20 k10
+   58.37 ±  7.81 m  pretrained geo r30 k10
+   59.15 ±  8.07 m  pretrained qe m3 + geo r30 k10

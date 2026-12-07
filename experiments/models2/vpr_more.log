@@ -1,0 +1,24 @@
+salad 53s
+boq_norm 58s
+boq_nonorm 56s
+eigenplaces 14s
+megaloc                            best 11.64/12.09 (k3 t0.1) | k3 t.1 11.64/12.09 | k5 t.05 11.86/12.43
+salad                              best 12.97/13.70 (k3 t0.05) | k3 t.1 13.07/13.95 | k5 t.05 13.29/13.98
+boq_norm                           best 12.89/13.86 (k2 t0.1) | k3 t.1 13.18/14.25 | k5 t.05 13.38/14.47
+boq_nonorm                         best 12.34/13.72 (k2 t0.08) | k3 t.1 12.67/13.90 | k5 t.05 12.80/13.96
+eigenplaces                        best 22.37/26.38 (k4 t0.03) | k3 t.1 23.86/28.66 | k5 t.05 23.02/27.79
+megaloc + 0.25 salad               best 11.43/12.28 (k3 t0.1) | k3 t.1 11.43/12.28 | k5 t.05 11.75/12.35
+megaloc + 0.5 salad                best 11.59/12.35 (k4 t0.08) | k3 t.1 11.71/12.35 | k5 t.05 11.76/12.40
+megaloc + 1 salad                  best 11.88/12.61 (k4 t0.08) | k3 t.1 11.91/12.76 | k5 t.05 11.96/12.69
+megaloc + 0.25 boq_norm            best 11.49/11.91 (k3 t0.1) | k3 t.1 11.49/11.91 | k5 t.05 11.66/12.14
+megaloc + 0.5 boq_norm             best 11.52/11.98 (k3 t0.08) | k3 t.1 11.50/12.00 | k5 t.05 11.58/12.06
+megaloc + 1 boq_norm               best 11.68/12.00 (k4 t0.08) | k3 t.1 11.68/12.09 | k5 t.05 11.73/12.23
+megaloc + 0.25 boq_nonorm          best 11.38/11.89 (k3 t0.1) | k3 t.1 11.38/11.89 | k5 t.05 11.66/12.14
+megaloc + 0.5 boq_nonorm           best 11.37/11.87 (k3 t0.1) | k3 t.1 11.37/11.87 | k5 t.05 11.59/12.01
+megaloc + 1 boq_nonorm             best 11.45/11.98 (k3 t0.1) | k3 t.1 11.45/11.98 | k5 t.05 11.64/12.12
+megaloc + 0.25 eigenplaces         best 12.07/12.69 (k3 t0.08) | k3 t.1 12.09/12.74 | k5 t.05 12.10/12.79
+megaloc + 0.5 eigenplaces          best 12.73/13.43 (k3 t0.05) | k3 t.1 12.74/13.72 | k5 t.05 12.76/13.68
+megaloc + 1 eigenplaces            best 13.86/15.15 (k3 t0.05) | k3 t.1 14.15/15.68 | k5 t.05 14.16/15.57
+megaloc + 0.5 salad + 0.5 boq_nonorm best 11.51/12.07 (k3 t0.08) | k3 t.1 11.51/12.07 | k5 t.05 11.63/12.16
+megaloc + 1 salad + 1 boq_nonorm   best 11.61/12.38 (k3 t0.08) | k3 t.1 11.62/12.42 | k5 t.05 11.79/12.49
+megaloc+.5 salad+.5 boq_nonorm+.5 eigen best 12.21/12.92 (k3 t0.05) | k3 t.1 12.22/13.12 | k5 t.05 12.20/12.96

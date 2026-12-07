@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local datasets and downloaded model checkpoints
+my_data*/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Local experiment/runtime artifacts
+*.zip
+tmp/
+results/

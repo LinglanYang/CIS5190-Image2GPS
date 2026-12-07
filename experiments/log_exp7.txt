@@ -1,0 +1,12 @@
+[exp7 gem+ms aug=strong] fold 0 (151s): cls 40.5  knn_k3 37.4  knn_k5 36.8  knn_k10 37.4
+[exp7 gem+ms aug=strong] fold 1 (295s): cls 48.4  knn_k3 48.8  knn_k5 48.9  knn_k10 48.3
+[exp7 gem+ms aug=strong] fold 2 (430s): cls 32.2  knn_k3 29.9  knn_k5 29.1  knn_k10 29.0
+[exp7 gem+ms aug=strong] fold 3 (566s): cls 38.0  knn_k3 32.4  knn_k5 32.1  knn_k10 32.2
+[exp7 gem+ms aug=strong] fold 4 (702s): cls 40.1  knn_k3 42.7  knn_k5 42.0  knn_k10 41.6
+[exp7 gem+ms aug=strong] DONE 702s | best variant knn_k10: 37.69 ± 6.84 m | cls 39.83  knn_k3 38.23  knn_k5 37.78  knn_k10 37.69
+[exp7 gem only aug=strong] fold 0 (135s): cls 40.3  knn_k3 37.1  knn_k5 36.3  knn_k10 36.4
+[exp7 gem only aug=strong] fold 1 (269s): cls 43.0  knn_k3 47.7  knn_k5 46.5  knn_k10 46.4
+[exp7 gem only aug=strong] fold 2 (402s): cls 34.3  knn_k3 29.9  knn_k5 30.0  knn_k10 30.0
+[exp7 gem only aug=strong] fold 3 (538s): cls 31.9  knn_k3 27.2  knn_k5 28.3  knn_k10 28.6
+[exp7 gem only aug=strong] fold 4 (674s): cls 40.1  knn_k3 40.7  knn_k5 39.7  knn_k10 38.8
+[exp7 gem only aug=strong] DONE 674s | best variant knn_k10: 36.03 ± 6.43 m | cls 37.93  knn_k3 36.52  knn_k5 36.14  knn_k10 36.03

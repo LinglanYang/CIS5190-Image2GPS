@@ -1,0 +1,20 @@
+[dino_last4] fold 0 (213s) k5_t0.02 20.9 k5_t0.05 20.3 k10_t0.02 21.0 k10_t0.05 20.4 k20_t0.02 21.0 k20_t0.05 20.5
+[dino_last4] fold 1 (423s) k5_t0.02 17.2 k5_t0.05 16.9 k10_t0.02 17.2 k10_t0.05 17.0 k20_t0.02 17.1 k20_t0.05 17.2
+[dino_last4] fold 2 (633s) k5_t0.02 29.0 k5_t0.05 28.9 k10_t0.02 28.9 k10_t0.05 28.7 k20_t0.02 28.8 k20_t0.05 28.8
+[dino_last4] fold 3 (842s) k5_t0.02 21.1 k5_t0.05 20.3 k10_t0.02 21.1 k10_t0.05 20.3 k20_t0.02 21.1 k20_t0.05 20.3
+[dino_last4] fold 4 (1043s) k5_t0.02 18.4 k5_t0.05 18.0 k10_t0.02 18.3 k10_t0.05 18.1 k20_t0.02 18.3 k20_t0.05 18.1
+[dino_last4] DONE k5_t0.02 21.31 k5_t0.05 20.88 k10_t0.02 21.28 k10_t0.05 20.90 k20_t0.02 21.27 k20_t0.05 21.00
+Traceback (most recent call last):
+  File "experiments/dino/finetune_cv.py", line 37, in <module>
+    net, *_ = recipe.fit_fold(x[tr], y[tr], recipe.base_cfg(aug="strong", reg_w=1.0, arch=arch, lr=lr))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "teammate_kit/recipe.py", line 223, in fit_fold
+    loss.backward()
+  File "/opt/anaconda3/lib/python3.12/site-packages/torch/_tensor.py", line 581, in backward
+    torch.autograd.backward(
+  File "/opt/anaconda3/lib/python3.12/site-packages/torch/autograd/__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "/opt/anaconda3/lib/python3.12/site-packages/torch/autograd/graph.py", line 825, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: view size is not compatible with input tensor's size and stride (at least one dimension spans across two contiguous subspaces). Use .reshape(...) instead.

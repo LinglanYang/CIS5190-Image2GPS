@@ -1,0 +1,4 @@
+fold 0 297s frozen_k5_t0.05_clean 16.1 frozen_k5_t0.05_shift 16.4 tuned_k5_t0.05_clean 17.8 tuned_k5_t0.05_shift 18.5 both_k5_t0.05_clean 16.4 both_k5_t0.05_shift 17.1
+fold 1 295s frozen_k5_t0.05_clean 14.0 frozen_k5_t0.05_shift 14.2 tuned_k5_t0.05_clean 14.7 tuned_k5_t0.05_shift 15.8 both_k5_t0.05_clean 14.1 both_k5_t0.05_shift 14.5
+fold 2 287s frozen_k5_t0.05_clean 20.9 frozen_k5_t0.05_shift 22.8 tuned_k5_t0.05_clean 20.5 tuned_k5_t0.05_shift 22.4 both_k5_t0.05_clean 19.8 both_k5_t0.05_shift 21.6
+fold 3 298s frozen_k5_t0.05_clean 15.2 frozen_k5_t0.05_shift 16.5 tuned_k5_t0.05_clean 15.8 tuned_k5_t0.05_shift 17.1 both_k5_t0.05_clean 15.0 both_k5_t0.05_shift 16.5

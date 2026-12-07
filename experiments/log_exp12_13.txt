@@ -1,0 +1,12 @@
+[exp12 convnext_tiny] fold 0 (239s): cls 29.4  knn_k3 30.3  knn_k5 29.9  knn_k10 29.9
+[exp12 convnext_tiny] fold 1 (475s): cls 38.2  knn_k3 39.6  knn_k5 39.3  knn_k10 39.0
+[exp12 convnext_tiny] fold 2 (708s): cls 25.9  knn_k3 24.8  knn_k5 24.6  knn_k10 24.5
+[exp12 convnext_tiny] fold 3 (941s): cls 33.0  knn_k3 28.9  knn_k5 28.7  knn_k10 28.7
+[exp12 convnext_tiny] fold 4 (1178s): cls 28.4  knn_k3 30.4  knn_k5 29.9  knn_k10 29.9
+[exp12 convnext_tiny] DONE 1178s | best variant knn_k10: 30.39 ± 4.72 m | cls 30.95  knn_k3 30.81  knn_k5 30.51  knn_k10 30.39
+[exp13 fusion] fold 0 (134s): cls 35.5  knn_k3 32.6  knn_k5 32.4  knn_k10 32.3  reg 43.0  fuse_tau0.5 32.4  fuse_tau0.6 33.0  fuse_tau0.7 36.3  fuse_tau0.8 40.2  fuse_tau0.9 42.3
+[exp13 fusion] fold 1 (268s): cls 37.9  knn_k3 37.7  knn_k5 37.7  knn_k10 37.6  reg 41.1  fuse_tau0.5 37.2  fuse_tau0.6 36.1  fuse_tau0.7 36.5  fuse_tau0.8 39.1  fuse_tau0.9 40.3
+[exp13 fusion] fold 2 (399s): cls 24.8  knn_k3 24.3  knn_k5 24.1  knn_k10 23.8  reg 34.7  fuse_tau0.5 23.8  fuse_tau0.6 23.4  fuse_tau0.7 25.8  fuse_tau0.8 30.1  fuse_tau0.9 33.4
+[exp13 fusion] fold 3 (542s): cls 26.6  knn_k3 24.4  knn_k5 24.3  knn_k10 24.2  reg 38.5  fuse_tau0.5 24.0  fuse_tau0.6 24.5  fuse_tau0.7 28.2  fuse_tau0.8 33.2  fuse_tau0.9 37.5
+[exp13 fusion] fold 4 (677s): cls 33.3  knn_k3 31.2  knn_k5 31.2  knn_k10 31.1  reg 40.2  fuse_tau0.5 31.6  fuse_tau0.6 32.5  fuse_tau0.7 34.5  fuse_tau0.8 36.4  fuse_tau0.9 39.2
+[exp13 fusion] DONE 677s | best variant fuse_tau0.5: 29.79 ± 5.19 m | cls 31.61  knn_k3 30.04  knn_k5 29.93  knn_k10 29.80  reg 39.50  fuse_tau0.5 29.79  fuse_tau0.6 29.91  fuse_tau0.7 32.26  fuse_tau0.8 35.78  fuse_tau0.9 38.55

@@ -1,0 +1,1 @@
+self-test: loaded 179/179 tensors, 64 photos in 22.5s, error on training photos 0.48 m (should be ~0-2 m)

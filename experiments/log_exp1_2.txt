@@ -1,0 +1,14 @@
+  d = torch.load(CACHE)
+[exp1 ResNet-18 regression] fold 0: 50.56 m  (67s)
+[exp1 ResNet-18 regression] fold 1: 54.83 m  (133s)
+[exp1 ResNet-18 regression] fold 2: 43.48 m  (198s)
+[exp1 ResNet-18 regression] fold 3: 53.85 m  (264s)
+[exp1 ResNet-18 regression] fold 4: 44.73 m  (333s)
+[exp1 ResNet-18 regression] 5-fold mean 49.49 ± 4.64 m, median 44.46 m
+  d = torch.load(CACHE)
+[exp2 CNN from scratch] fold 0: 62.94 m  (296s)
+[exp2 CNN from scratch] fold 1: 70.10 m  (585s)
+[exp2 CNN from scratch] fold 2: 62.27 m  (881s)
+[exp2 CNN from scratch] fold 3: 72.88 m  (1173s)
+[exp2 CNN from scratch] fold 4: 56.78 m  (1466s)
+[exp2 CNN from scratch] 5-fold mean 65.00 ± 5.79 m, median 55.02 m
